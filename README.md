@@ -1,2 +1,23 @@
-# Forma-o-Power-BI-Analyst
-Projeto desenvolvido em Power BI com base na base Sample Financials, com foco na criação de um relatório interativo e visualmente estruturado. O dashboard explora navegabilidade por meio de botões, segmentadores e indicadores, permitindo a análise dinâmica de diferentes visuais sobre um mesmo contexto.
+Desafio de Projeto – Power BI Analyst
+
+Projeto desenvolvido como parte da formação Power BI Analyst da DIO, com o objetivo de criar um relatório mais elaborado a partir da base Sample Financials.
+
+O relatório foi construído no Power BI explorando conceitos de modelagem de dados, visualização e interatividade, com foco em uma boa experiência do usuário e navegabilidade entre páginas e visuais.
+
+
+- Principais recursos utilizados
+
+Estrutura de relatório bem definida
+
+Botões de navegação entre páginas
+
+Segmentadores de dados interativos
+
+Indicadores e botões para alternar visuais sobre o mesmo tema
+
+Organização visual seguindo boas práticas de layout
+
+
+- Objetivo
+
+Consolidar os conhecimentos adquiridos ao longo do curso e fortalecer o portfólio profissional com um projeto prático em Power BI.
